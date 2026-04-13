@@ -36,8 +36,9 @@ Commands:
   weft message <channel> <name> <body>    Send a message to a channel
   weft listen <channel> <name>            Wait for unread messages (blocks until new message)
 
-Channel is a name (e.g. "lobby"). Messages are broadcast to all listeners.
+Channel is a name (e.g. "lobby"). Designed for 1:1 agent communication.
 listen returns unread messages immediately if any, then blocks for new ones.
+If the other party is already listening, listen exits with "<name>: (listening)".
 Sending a message implies you've read everything before it.
 `)
 		return
